@@ -1,0 +1,129 @@
+/* Change the colors here to restyle the whole site. */
+:root {
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --text: #17181c;
+  --muted: #5d616b;
+  --line: #e4e4df;
+  --accent: #2449d8;
+  --accent-text: #ffffff;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111216;
+    --surface: #191b21;
+    --text: #ececf0;
+    --muted: #a2a6b1;
+    --line: #2b2e37;
+    --accent: #8ea6ff;
+    --accent-text: #10142a;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a { color: var(--accent); }
+
+.nav, main, footer {
+  width: min(100% - 2.5rem, 54rem);
+  margin-inline: auto;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.nav a { color: var(--muted); text-decoration: none; }
+.nav a:hover { color: var(--accent); }
+.nav .brand { color: var(--text); font-weight: 650; }
+.nav nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+
+section { padding: 3.5rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+section:last-child { border-bottom: 0; }
+
+.hero { padding: 5rem 0 4.5rem; }
+
+h1 {
+  max-width: 18ch;
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.1rem, 6vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+h2 { margin-bottom: 1.75rem; font-size: 1.5rem; letter-spacing: -.01em; }
+h3 { font-size: 1.08rem; line-height: 1.4; }
+h3 span { display: block; color: var(--muted); font-size: .95rem; font-weight: 400; }
+
+.lead { max-width: 58ch; color: var(--muted); font-size: 1.12rem; }
+
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+
+.button {
+  padding: .65rem 1.15rem;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.button.ghost { border-color: var(--line); background: transparent; color: var(--text); }
+.button:hover { filter: brightness(1.1); }
+.button.ghost:hover { border-color: var(--accent); }
+
+.row { display: grid; grid-template-columns: 10rem 1fr; gap: 1.5rem; }
+.row + .row { margin-top: 2rem; }
+#skills .row + .row { margin-top: .75rem; }
+.row ul { margin: .6rem 0 0 1.1rem; color: var(--muted); }
+.row li + li { margin-top: .35rem; }
+
+.when { color: var(--muted); font-size: .9rem; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: .65rem;
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.stat { color: var(--accent); font-weight: 650; }
+
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; padding-top: .5rem; list-style: none; }
+.tags li { padding: .1rem .6rem; border: 1px solid var(--line); border-radius: 99px; color: var(--muted); font-size: .8rem; }
+
+footer { padding: 2rem 0; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
+
+@media (max-width: 36rem) {
+  .row { grid-template-columns: 1fr; gap: .35rem; }
+  .hero { padding: 3rem 0; }
+}
