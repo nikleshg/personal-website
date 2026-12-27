@@ -22,7 +22,10 @@
   try {
     renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   } catch (e) {
-    $(".hero").classList.add("no-webgl");
+    // no 3D available: show a still picture of the model instead
+    $("#still").hidden = false;
+    canvas.hidden = $("#pins").hidden = walkBtn.hidden = true;
+    caption.textContent = "A still of the 3D model. Your browser has 3D graphics turned off.";
     window.MODEL = null;
     return;
   }

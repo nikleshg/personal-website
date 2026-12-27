@@ -34,8 +34,8 @@ figcaption { display: flex; justify-content: space-between; align-items: baselin
 #caption strong { color: var(--ink); font-weight: 500; }
 .quiet { min-height: 2.25rem; padding: .25rem .9rem; border: 1px solid var(--line); border-radius: 99px; font-size: .875rem; color: var(--ink); white-space: nowrap; }
 .quiet:hover, .quiet[aria-pressed="true"] { border-color: var(--ink); }
-.no-webgl .model { display: none; }
-.hero.no-webgl { grid-template-columns: 1fr; }
+#still { width: 100%; height: 100%; object-fit: contain; }
+#still[hidden], #model[hidden], #pins[hidden], #walk[hidden] { display: none; }
 
 main > section:not(.hero) { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 2rem; padding: 4.5rem 0; border-top: 1px solid var(--line); }
 h2 { font-size: 1.05rem; }
