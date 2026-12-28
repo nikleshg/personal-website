@@ -4,7 +4,7 @@
   const canvas = document.getElementById("field"), g = canvas.getContext("2d");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const small = matchMedia("(max-width: 56rem)");
-  const N = small.matches ? 2200 : 4800;
+  const N = small.matches ? 1600 : 3600;
   const TAU = Math.PI * 2;
   let seed = 11;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -170,5 +170,6 @@
     });
   }
   resize();
-  requestAnimationFrame(frame);
+  // let the text appear first, then start the animation
+  setTimeout(() => requestAnimationFrame(now => { last = now; frame(now); }), 200);
 })();
