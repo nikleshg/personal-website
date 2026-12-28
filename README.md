@@ -2,6 +2,6 @@
 
 My portfolio: https://nikleshg.github.io/personal-website/
 
-Plain HTML, CSS and JavaScript with a small Three.js model. No build step. Text lives in `content.js`.
+Scroll and a few thousand points rearrange into each project. Plain HTML, CSS and JavaScript: no build step, no libraries. Text lives in `content.js`; the shapes are in `js/particles.js`.
 
-Three.js is MIT licensed (`vendor/three-LICENSE.txt`). Font: Geist (SIL Open Font License).
+Font: Schibsted Grotesk (SIL Open Font License).

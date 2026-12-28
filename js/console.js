@@ -12,7 +12,7 @@
   };
   const go = id => { box.close(); document.getElementById(id).scrollIntoView(); };
   const commands = {
-    help: () => print("whoami, projects, open <number>, walk, work, experience, education, contact, clear, exit"),
+    help: () => print("whoami, projects, open <number>, goto <number>, work, experience, education, contact, clear, exit"),
     whoami: () => print(`${S.name}. ${S.intro}`),
     projects: () => S.projects.forEach((p, i) => print(`${i + 1}. ${p.title}`)),
     open: n => {
@@ -22,7 +22,7 @@
       print(p.tags);
     },
     education: () => go("education"),
-    walk: () => { if (!window.MODEL) return print("The model can't run in this browser."); go("top"); window.MODEL.walk(true); },
+    goto: n => { if (!document.getElementById(`project-${n}`)) return print("Type: goto 1 to 6"); go(`project-${n}`); },
     work: () => go("work"),
     experience: () => go("experience"),
     contact: () => { print(S.email); print(S.github); print(S.linkedin); },

@@ -8,7 +8,8 @@ window.SITE = {
   github: "https://github.com/nikleshg",
   linkedin: "https://www.linkedin.com/in/niklesh-giragama-8231551b9/",
 
-  // The first six projects are also the objects on the 3D model ("short" is the label).
+  // The first six projects each get a full screen and their own particle shape
+  // ("short" names it). Shapes follow this order, so keep the order or edit js/particles.js.
   // "status" is optional. Add "link" only for public code.
   projects: [
     { title: "Job Applier", short: "Job Applier", type: "AI", status: "In progress", line: "Tailored applications, reviewed and submitted by a person", text: "A local app that finds matching jobs, drafts a tailored resume and cover letter for the ones you approve, and fills in the application for you to check before submitting.", tags: "Node.js, Claude Code, browser automation" },
