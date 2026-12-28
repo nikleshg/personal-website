@@ -58,6 +58,7 @@ h1 { font-size: clamp(2.6rem, 4.7vw, 4.4rem); line-height: 1.02; letter-spacing:
 .sheet { background: var(--bg); padding: 0 var(--gutter); }
 .block { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 2rem; padding: 5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 3rem; }
 .block h2 { font-size: 1.5rem; letter-spacing: -.02em; }
+.prose { max-width: 62ch; color: var(--muted); }
 .job { display: grid; grid-template-columns: 10rem 1fr; gap: 1.5rem; }
 .job + .job { margin-top: 2.75rem; }
 .job h3 { font-size: 1.2rem; line-height: 1.35; }
