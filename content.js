@@ -32,9 +32,6 @@ window.SITE = {
     { when: "Jun – Aug 2024", role: "AI Intern", org: "Integem Inc.", text: "Cut image recognition training time by 25% by optimizing CNN training, and brought AI and robotics workshops to Nvidia Jetson." }
   ],
 
-  // The "How I use AI" section.
-  ai: "I use Claude Code every day as a coding partner: planning features, writing and debugging code, running tests and reviewing changes, often with several agents on separate tasks. I used it to build a job application assistant and this site. I also build AI into projects: Napkin-to-Code uses the Gemini API to turn a hand-drawn wireframe into a web page, and my video pipeline uses generative video and voice models. I treat the output as a draft, so I test it, read the code and check claims against the source before I rely on it.",
-
   toolkit: [
     ["Languages", "Python, C, C++, Java, JavaScript, Swift, Kotlin, SQL, Bash"],
     ["Machine learning", "PyTorch, TensorFlow, Scikit-learn, NumPy"],
